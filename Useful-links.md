@@ -1,5 +1,6 @@
 * [Kolins's RTD2662 archive](https://www.kolins.cz/share/RTD2662/) - Most of files has been downloaded from here, in-case if website will go down.
 * [Matt Millman's ROVAtools](tech.mattmillman.com/lcd/rovatools/) - Here is many useful information (mainly in comments) about RTD2662
+* [OpenRTD2662](http://openrtd2662.ru) - Website in Russian language about development of custom LCD driver board
 * [Wenku Baidu](https://wenku.baidu.com/search?word=rtd2662&org=0&lm=0&od=0&pn=10) - By searching RTD2662/RTD2660 you can find many useful information, some of them are free to download (account required), some of them are paid. Please, if you will found something interesting, please create issue here and attach document.
 * [DSSZ Source codes database](https://www.dssz.com/search.php?keyword=RTD2660) - By searching RTD2662/RTD2660 you can find many documentations, but you must pay or add source codes to download them. Please, if you will get some of source codes, please create issue here and attach it.
 * [CodeForge database](http://www.codeforge.com/article/258602) - It's English alternative of DSSZ
